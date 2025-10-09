@@ -6,7 +6,8 @@
   "type": "module",
   "scripts": {
     "rolldown": "rolldown -c rollup.config.js && nodejs bundle.js",
-    "rollup": "rollup -c rollup.config.js && nodejs bundle.js"
+    "rollup": "rollup -c rollup.config.js && nodejs bundle.js",
+    "esbuild": "esbuild index.js --bundle --outfile=bundle.js && nodejs bundle.js"
   },
   "author": "",
   "license": "ISC",
@@ -14,6 +15,7 @@
     "@rollup/plugin-commonjs": "28.0.6",
     "@rollup/plugin-json": "6.1.0",
     "@rollup/plugin-node-resolve": "16.0.2",
+    "esbuild": "0.25.10",
     "rolldown": "1.0.0-beta.42",
     "rollup": "4.52.4"
   },
