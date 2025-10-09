@@ -3,7 +3,7 @@ import commonjs from '@rollup/plugin-commonjs';
 import json from '@rollup/plugin-json';
 import process from 'node:process';
 
-let isRolldown = process.argv.some((arg) => arg.includes('rolldown'));
+let isRolldown = process.argv.some((arg) => arg.includes('.bin/rolldown'));
 
 export default {
   input: 'index.js',
